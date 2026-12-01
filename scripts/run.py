@@ -393,7 +393,45 @@ def sig_txt(x, close=None):
     return t
 
 
+def rate(r):
+    """Buy score 0-5 (one point each) and a sell-watch note. Rules of thumb, not advice."""
+    sn = r.get("since") or {}
+    cross, turn = sn.get("cross"), sn.get("turn")
+    pts, why = 0, []
+    if cross and turn:
+        pts += 1; why.append("MA cross and HMA turn both bullish")
+    if r.get("fresh"):
+        pts += 1; why.append("fresh signal")
+    gains = [x["pct"] for x in (cross, turn) if x]
+    if gains and max(gains) <= 5:
+        pts += 1; why.append("gain since signal 5% or less")
+    if r.get("above_hma"):
+        pts += 1; why.append("price above HMA 26")
+    fh = r.get("from_high")
+    if fh is not None and fh <= -10:
+        pts += 1; why.append("10% or more below 52-wk high")
+    sell = []
+    if gains and max(gains) >= 15:
+        sell.append("up 15% or more since signal")
+    if fh is not None and fh > -3:
+        sell.append("within 3% of 52-wk high")
+    if not r.get("above_hma"):
+        sell.append("below HMA 26")
+    return pts, why, sell
+
+
+def pick_cell(r):
+    pts, why, sell = rate(r)
+    lab = "Buy first" if pts >= 4 else ("Consider" if pts == 3 else "Wait")
+    c = "up" if pts >= 4 else ("" if pts == 3 else "mut")
+    out = f'<span class="{c}"><b>{pts}/5</b> {lab}</span>'
+    if sell:
+        out += '<br><span class="warn small">Sell watch: ' + html.escape("; ".join(sell)) + "</span>"
+    return out
+
+
 def table(rows, scan_date=None):
+    rows = sorted(rows, key=lambda r: (-rate(r)[0], r.get("best", 99), r["symbol"]))
     if not rows:
         return '<p class="mut">None.</p>'
     def since_cell(x):
@@ -405,7 +443,7 @@ def table(rows, scan_date=None):
         dv = (f'<br><span class="small {"up" if x["tr_pct"] > 0 else ("dn" if x["tr_pct"] < 0 else "")}">with dividend {x["tr_pct"]:+.1f}% ({x["tr_diff"]:+,.2f})</span>'
               if x.get("tr_pct") is not None else "")
         return f'<span class="{c}">{x["pct"]:+.1f}%{df}</span>{dv}<br><span class="mut small">{bars_txt(x["bars_ago"])}{d}</span>'
-    t = ['<div class="wrap"><table><tr><th>Stock</th><th>Signals</th><th>Since MA cross</th><th>Since HMA turn</th><th>Price vs HMA 26</th><th>9 vs 26 SMA</th><th>Distance from 52-wk high</th><th>Earnings</th></tr>']
+    t = ['<div class="wrap"><table><tr><th>Stock</th><th>Pick</th><th>Signals</th><th>Since MA cross</th><th>Since HMA turn</th><th>Price vs HMA 26</th><th>9 vs 26 SMA</th><th>Distance from 52-wk high</th><th>Earnings</th></tr>']
     for r in rows:
         link = "https://www.tradingview.com/chart/?symbol=" + r["tv"].replace(":", "%3A")
         sig = "".join(f'<span class="tag">{sig_txt(s, r["close"])}</span>' for s in r["signals"])
@@ -416,6 +454,7 @@ def table(rows, scan_date=None):
             f'<tr class="s"><td><a href="{link}" target="_blank" rel="noopener">{html.escape(r["symbol"])}</a>'
             f'<br><span class="mut small">{html.escape(r["name"])}</span>'
             f'<br><span class="mut small">Close {dt.date.fromisoformat(scan_date).strftime("%d %b") if scan_date else "last"}: {fmt_px(r["close"])}</span></td>'
+            f"<td data-l=\"Pick\">{pick_cell(r)}</td>"
             f"<td class=\"sg\" data-l=\"Signals\">{sig}</td>"
             f"<td data-l=\"Since MA cross\">{since_cell((r.get('since') or {}).get('cross'))}</td>"
             f"<td data-l=\"Since HMA turn\">{since_cell((r.get('since') or {}).get('turn'))}</td>"
@@ -858,6 +897,14 @@ def page(scan, past, depth):
         parts.append(f'<p class="mut">Market breadth: {m["ma_bull"]} of {m["total"]} stocks have the 9 SMA above the 26 SMA. '
                      f'{m["hma_up"]} of {m["total"]} have a rising Hull MA 26.</p>')
         fn = scan.get("fresh_n", 3)
+        cand = sorted((r for r in m["rows"] + (m.get("monitored") or []) if rate(r)[0] >= 4),
+                      key=lambda r: (-rate(r)[0], r.get("best", 99), r["symbol"]))[:5]
+        if cand:
+            items = "".join(f'<li><b>{html.escape(r["symbol"])}</b> {html.escape(r["name"])} &middot; {rate(r)[0]}/5 &middot; '
+                            f'{html.escape(", ".join(rate(r)[1]))}</li>' for r in cand)
+            parts.append(f'<div class="box small"><p><b>Best candidates to buy now</b> (score 4 or 5 of 5, top 5)</p><ul>{items}</ul></div>')
+        else:
+            parts.append('<div class="box small"><p><b>Best candidates to buy now:</b> none scores 4 or more today.</p></div>')
         parts.append(f"<h3>Fresh signals (last {fn} candles)</h3>" + table(fresh, scan["scan_date"]))
         parts.append(f"<h3>Earlier signals ({fn + 1} to {WINDOW} candles ago)</h3>" + table(older, scan["scan_date"]))
         mon_rows = m.get("monitored") or []
@@ -874,6 +921,7 @@ def page(scan, past, depth):
                  "No minimum size is applied, so a turn on a flat line can be weak.</p>"
                  "<p><b>Price vs HMA 26:</b> whether the latest close is above the Hull MA. <b>9 vs 26 SMA:</b> the gap between the two averages. <b>Prices and dividends:</b> gains are plain price differences (the price you would have paid and the price now). Where a stock went ex-dividend after the signal, a second line shows the gain with the dividend added. Signals themselves use dividend-adjusted prices where we have them, so a dividend drop does not create a false signal. We only have dividend data for some stocks so far. <b>Since MA cross / Since HMA turn:</b> price change from the close on the day of the last 9/26 cross, and of the last Hull MA turn up, to the latest close. Shown while the cross or turn is still in force, even if it is older than 12 candles. <b>Distance from 52-wk high:</b> how far the latest close is below the highest price of the last 52 weeks.</p>"
                  "<p><b>Monitoring:</b> a stock is added when it shows a fresh or earlier signal. It stays on the list while the 9 SMA is above the 26 SMA or the Hull MA 26 is rising, even after its signal is older than 12 candles. When the 9 SMA is below the 26 SMA and the Hull MA is falling, it is removed and shown under Removed from monitoring for that scan.</p>"
+                 "<p><b>Pick score (buy side):</b> one point each for: MA cross and HMA turn both bullish; fresh signal; gain since signal of 5% or less; price above the Hull MA 26; 10% or more below the 52-week high. 4 or 5 = Buy first, 3 = Consider, 2 or less = Wait. Rows in each table are sorted by this score. <b>Sell watch (sell side):</b> shown when a stock is up 15% or more since its signal, is within 3% of its 52-week high, or has fallen below the Hull MA 26. A stock is removed when both the MA and the Hull MA turn bearish. These are simple rules of thumb for sorting a long list, not financial advice.</p>"
                  "<p><b>Earnings:</b> shown only when results are due within 7 days of the scan date, because signals around earnings are less reliable.</p>"
                  "<p><b>Fundamentals line:</b> numbers from TradingView. EPS and revenue vs est. compare the last report with analyst estimates. "
                  "Revenue 12m and EPS 12m are growth over the last twelve months. n/m means not meaningful (a tiny base gives huge percentages). "
