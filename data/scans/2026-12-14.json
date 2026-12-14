@@ -1,0 +1,2004 @@
+{
+ "scan_date": "2026-12-14",
+ "run_at": "2026-12-14T17:23:48+08:00",
+ "fresh_n": 5,
+ "markets": {
+  "PSEi": {
+   "monitored": [
+    {
+     "tv": "PSE:LTG",
+     "symbol": "LTG",
+     "name": "LT Group",
+     "close": 15.46,
+     "since": {
+      "cross": {
+       "bars_ago": 19,
+       "px": 15.32,
+       "diff": 0.14,
+       "pct": 0.9,
+       "date": "2026-11-13"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": 0.23,
+     "from_high": -4.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 19,
+       "px": 15.32,
+       "date": "2026-11-13"
+      }
+     ],
+     "best": 19,
+     "fresh": false
+    },
+    {
+     "tv": "PSE:BDO",
+     "symbol": "BDO",
+     "name": "BDO Unibank",
+     "close": 119.2,
+     "since": {},
+     "above_hma": false,
+     "gap_pct": 0.59,
+     "from_high": -17.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [],
+     "best": 99,
+     "fresh": false
+    },
+    {
+     "tv": "PSE:MONDE",
+     "symbol": "MONDE",
+     "name": "Monde Nissin",
+     "close": 6.84,
+     "since": {},
+     "above_hma": true,
+     "gap_pct": 5.54,
+     "from_high": -8.2,
+     "earnings": null,
+     "fund": null,
+     "signals": [],
+     "best": 99,
+     "fresh": false
+    }
+   ],
+   "removed": [],
+   "prices": {
+    "PSE:ICT": 798.0,
+    "PSE:SM": 600.0,
+    "PSE:BDO": 119.2,
+    "PSE:BPI": 96.75,
+    "PSE:MER": 438.0,
+    "PSE:SMPH": 16.0,
+    "PSE:AC": 501.0,
+    "PSE:MBT": 61.9,
+    "PSE:TEL": 921.0,
+    "PSE:EMI": 15.1,
+    "PSE:ALI": 13.24,
+    "PSE:GLO": 1225.0,
+    "PSE:AEV": 34.0,
+    "PSE:JFC": 146.5,
+    "PSE:LTG": 15.46,
+    "PSE:SMC": 66.0,
+    "PSE:AREIT": 33.0,
+    "PSE:CBC": 54.1,
+    "PSE:JGS": 17.12,
+    "PSE:URC": 63.0,
+    "PSE:RCR": 5.81,
+    "PSE:MYNLD": 15.36,
+    "PSE:PGOLD": 41.8,
+    "PSE:MONDE": 6.84,
+    "PSE:ACEN": 2.05,
+    "PSE:CNPF": 29.9,
+    "PSE:GTCAP": 432.6,
+    "PSE:DMC": 6.34,
+    "PSE:SCC": 9.2,
+    "PSE:PLUS": 5.24
+   },
+   "label": "PSEi (30 stocks)",
+   "total": 30,
+   "ma_bull": 13,
+   "hma_up": 20,
+   "rows": [
+    {
+     "tv": "PSE:GTCAP",
+     "symbol": "GTCAP",
+     "name": "GT Capital Holdings",
+     "close": 432.6,
+     "since": {
+      "cross": {
+       "bars_ago": 0,
+       "px": 432.6,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-14"
+      },
+      "turn": {
+       "bars_ago": 6,
+       "px": 448.0,
+       "diff": -15.4,
+       "pct": -3.4,
+       "date": "2026-12-03"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 0.24,
+     "from_high": -39.3,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 0,
+       "px": 432.6,
+       "date": "2026-12-14"
+      },
+      {
+       "type": "HMA turn",
+       "bars_ago": 6,
+       "px": 448.0,
+       "date": "2026-12-03"
+      }
+     ],
+     "best": 0,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:AEV",
+     "symbol": "AEV",
+     "name": "Aboitiz Equity Ventures",
+     "close": 34.0,
+     "since": {
+      "turn": {
+       "bars_ago": 0,
+       "px": 34.0,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-14"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -5.22,
+     "from_high": -17.9,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 0,
+       "px": 34.0,
+       "date": "2026-12-14"
+      }
+     ],
+     "best": 0,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:SMC",
+     "symbol": "SMC",
+     "name": "San Miguel Corp",
+     "close": 66.0,
+     "since": {
+      "cross": {
+       "bars_ago": 1,
+       "px": 66.0,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-11"
+      },
+      "turn": {
+       "bars_ago": 5,
+       "px": 66.0,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-04"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": 0.68,
+     "from_high": -23.3,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 1,
+       "px": 66.0,
+       "date": "2026-12-11"
+      },
+      {
+       "type": "HMA turn",
+       "bars_ago": 5,
+       "px": 66.0,
+       "date": "2026-12-04"
+      }
+     ],
+     "best": 1,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:ALI",
+     "symbol": "ALI",
+     "name": "Ayala Land",
+     "close": 13.24,
+     "since": {
+      "turn": {
+       "bars_ago": 1,
+       "px": 13.28,
+       "diff": -0.04,
+       "pct": -0.3,
+       "date": "2026-12-11"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -8.2,
+     "from_high": -44.0,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 1,
+       "px": 13.28,
+       "date": "2026-12-11"
+      }
+     ],
+     "best": 1,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:CBC",
+     "symbol": "CBC",
+     "name": "China Banking Corp",
+     "close": 54.1,
+     "since": {
+      "cross": {
+       "bars_ago": 20,
+       "px": 50,
+       "diff": 4.1,
+       "pct": 8.2,
+       "date": "2026-11-12"
+      },
+      "turn": {
+       "bars_ago": 1,
+       "px": 53.0,
+       "diff": 1.1,
+       "pct": 2.1,
+       "date": "2026-12-11"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": 1.71,
+     "from_high": -23.8,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 1,
+       "px": 53.0,
+       "date": "2026-12-11"
+      }
+     ],
+     "best": 1,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:CNPF",
+     "symbol": "CNPF",
+     "name": "Century Pacific Food",
+     "close": 29.9,
+     "since": {
+      "cross": {
+       "bars_ago": 2,
+       "px": 29.15,
+       "diff": 0.75,
+       "pct": 2.6,
+       "date": "2026-12-10"
+      },
+      "turn": {
+       "bars_ago": 6,
+       "px": 28.0,
+       "diff": 1.9,
+       "pct": 6.8,
+       "date": "2026-12-03"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": 1.61,
+     "from_high": -27.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 2,
+       "px": 29.15,
+       "date": "2026-12-10"
+      },
+      {
+       "type": "HMA turn",
+       "bars_ago": 6,
+       "px": 28.0,
+       "date": "2026-12-03"
+      }
+     ],
+     "best": 2,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:DMC",
+     "symbol": "DMC",
+     "name": "DMCI Holdings",
+     "close": 6.34,
+     "since": {
+      "turn": {
+       "bars_ago": 2,
+       "px": 6.32,
+       "diff": 0.02,
+       "pct": 0.3,
+       "date": "2026-12-10"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -2.86,
+     "from_high": -43.2,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 2,
+       "px": 6.32,
+       "date": "2026-12-10"
+      }
+     ],
+     "best": 2,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:MYNLD",
+     "symbol": "MYNLD",
+     "name": "Maynilad Water Services",
+     "close": 15.36,
+     "since": {
+      "turn": {
+       "bars_ago": 2,
+       "px": 15.4,
+       "diff": -0.04,
+       "pct": -0.3,
+       "date": "2026-12-10"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -3.8,
+     "from_high": -37.2,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 2,
+       "px": 15.4,
+       "date": "2026-12-10"
+      }
+     ],
+     "best": 2,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:TEL",
+     "symbol": "TEL",
+     "name": "PLDT",
+     "close": 921.0,
+     "since": {
+      "turn": {
+       "bars_ago": 2,
+       "px": 931.0,
+       "diff": -10.0,
+       "pct": -1.1,
+       "date": "2026-12-10"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -6.72,
+     "from_high": -36.3,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 2,
+       "px": 931.0,
+       "date": "2026-12-10"
+      }
+     ],
+     "best": 2,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:MER",
+     "symbol": "MER",
+     "name": "Manila Electric",
+     "close": 438.0,
+     "since": {
+      "cross": {
+       "bars_ago": 3,
+       "px": 438.0,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-09"
+      },
+      "turn": {
+       "bars_ago": 8,
+       "px": 419.0,
+       "diff": 19.0,
+       "pct": 4.5,
+       "date": "2026-12-01"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 4.77,
+     "from_high": -35.5,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 3,
+       "px": 438.0,
+       "date": "2026-12-09"
+      },
+      {
+       "type": "HMA turn",
+       "bars_ago": 8,
+       "px": 419.0,
+       "date": "2026-12-01"
+      }
+     ],
+     "best": 3,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:ICT",
+     "symbol": "ICT",
+     "name": "International Container Terminal Services",
+     "close": 798.0,
+     "since": {
+      "cross": {
+       "bars_ago": 4,
+       "px": 822.5,
+       "diff": -24.5,
+       "pct": -3.0,
+       "date": "2026-12-07"
+      },
+      "turn": {
+       "bars_ago": 10,
+       "px": 770.0,
+       "diff": 28.0,
+       "pct": 3.6,
+       "date": "2026-11-26"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 3.52,
+     "from_high": -23.9,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 4,
+       "px": 822.5,
+       "date": "2026-12-07"
+      },
+      {
+       "type": "HMA turn",
+       "bars_ago": 10,
+       "px": 770.0,
+       "date": "2026-11-26"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:JFC",
+     "symbol": "JFC",
+     "name": "Jollibee Foods",
+     "close": 146.5,
+     "since": {
+      "turn": {
+       "bars_ago": 4,
+       "px": 150.0,
+       "diff": -3.5,
+       "pct": -2.3,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": -0.25,
+     "from_high": -33.9,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 4,
+       "px": 150.0,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:JGS",
+     "symbol": "JGS",
+     "name": "JG Summit Holdings",
+     "close": 17.12,
+     "since": {
+      "turn": {
+       "bars_ago": 4,
+       "px": 16.78,
+       "diff": 0.34,
+       "pct": 2.0,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -0.19,
+     "from_high": -45.7,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 4,
+       "px": 16.78,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:PGOLD",
+     "symbol": "PGOLD",
+     "name": "Puregold Price Club",
+     "close": 41.8,
+     "since": {
+      "cross": {
+       "bars_ago": 14,
+       "px": 39.75,
+       "diff": 2.05,
+       "pct": 5.2,
+       "date": "2026-11-20"
+      },
+      "turn": {
+       "bars_ago": 4,
+       "px": 41.0,
+       "diff": 0.8,
+       "pct": 2.0,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": 1.55,
+     "from_high": -14.9,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 4,
+       "px": 41.0,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:PLUS",
+     "symbol": "PLUS",
+     "name": "DigiPlus Interactive",
+     "close": 5.24,
+     "since": {
+      "turn": {
+       "bars_ago": 4,
+       "px": 5.5,
+       "diff": -0.26,
+       "pct": -4.7,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -5.79,
+     "from_high": -81.5,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 4,
+       "px": 5.5,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "PSE:SCC",
+     "symbol": "SCC",
+     "name": "Semirara Mining & Power",
+     "close": 9.2,
+     "since": {
+      "turn": {
+       "bars_ago": 6,
+       "px": 10.0,
+       "diff": -0.8,
+       "pct": -8.0,
+       "date": "2026-12-03"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -2.86,
+     "from_high": -72.3,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 6,
+       "px": 10.0,
+       "date": "2026-12-03"
+      }
+     ],
+     "best": 6,
+     "fresh": false
+    },
+    {
+     "tv": "PSE:MBT",
+     "symbol": "MBT",
+     "name": "Metropolitan Bank & Trust",
+     "close": 61.9,
+     "since": {
+      "cross": {
+       "bars_ago": 8,
+       "px": 63.2,
+       "diff": -1.3,
+       "pct": -2.1,
+       "date": "2026-12-01"
+      },
+      "turn": {
+       "bars_ago": 9,
+       "px": 62.75,
+       "diff": -0.85,
+       "pct": -1.4,
+       "date": "2026-11-27"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 0.81,
+     "from_high": -20.9,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 8,
+       "px": 63.2,
+       "date": "2026-12-01"
+      },
+      {
+       "type": "HMA turn",
+       "bars_ago": 9,
+       "px": 62.75,
+       "date": "2026-11-27"
+      }
+     ],
+     "best": 8,
+     "fresh": false
+    },
+    {
+     "tv": "PSE:URC",
+     "symbol": "URC",
+     "name": "Universal Robina",
+     "close": 63.0,
+     "since": {
+      "turn": {
+       "bars_ago": 8,
+       "px": 62.9,
+       "diff": 0.1,
+       "pct": 0.2,
+       "date": "2026-12-01"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": 1.48,
+     "from_high": -23.2,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 8,
+       "px": 62.9,
+       "date": "2026-12-01"
+      }
+     ],
+     "best": 8,
+     "fresh": false
+    },
+    {
+     "tv": "PSE:SM",
+     "symbol": "SM",
+     "name": "SM Investments",
+     "close": 600.0,
+     "since": {
+      "turn": {
+       "bars_ago": 10,
+       "px": 571.0,
+       "diff": 29.0,
+       "pct": 5.1,
+       "date": "2026-11-26"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 4.91,
+     "from_high": -20.8,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 10,
+       "px": 571.0,
+       "date": "2026-11-26"
+      }
+     ],
+     "best": 10,
+     "fresh": false
+    }
+   ]
+  },
+  "HSI": {
+   "monitored": [
+    {
+     "tv": "HKEX:981",
+     "symbol": "981",
+     "name": "SMIC",
+     "close": 50.6,
+     "since": {
+      "cross": {
+       "bars_ago": 17,
+       "px": 50.5,
+       "diff": 0.1,
+       "pct": 0.2,
+       "date": "2026-11-19"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 3.44,
+     "from_high": -45.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 17,
+       "px": 50.5,
+       "date": "2026-11-19"
+      }
+     ],
+     "best": 17,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:1347",
+     "symbol": "1347",
+     "name": "Hua Hong Semiconductor",
+     "close": 73.55,
+     "since": {
+      "cross": {
+       "bars_ago": 19,
+       "px": 74.6,
+       "diff": -1.05,
+       "pct": -1.4,
+       "date": "2026-11-17"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 2.39,
+     "from_high": -66.5,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 19,
+       "px": 74.6,
+       "date": "2026-11-17"
+      }
+     ],
+     "best": 19,
+     "fresh": false
+    }
+   ],
+   "removed": [
+    {
+     "tv": "HKEX:1299",
+     "symbol": "1299",
+     "name": "AIA",
+     "close": 70.95,
+     "entered": "2026-12-07",
+     "entry_close": 74.8,
+     "pct_since_added": -5.1,
+     "last": {
+      "turn": {
+       "pct": -0.6,
+       "px": 74.8
+      }
+     }
+    },
+    {
+     "tv": "HKEX:2359",
+     "symbol": "2359",
+     "name": "WuXi AppTec",
+     "close": 184.9,
+     "entered": "2026-11-30",
+     "entry_close": 197.5,
+     "pct_since_added": -6.4,
+     "last": {
+      "cross": {
+       "pct": -6.1,
+       "px": 196.8
+      },
+      "turn": {
+       "pct": -6.4,
+       "px": 197.5
+      }
+     }
+    },
+    {
+     "tv": "HKEX:16",
+     "symbol": "16",
+     "name": "Sun Hung Kai Properties",
+     "close": 106.3,
+     "entered": "2026-12-03",
+     "entry_close": 109.4,
+     "pct_since_added": -2.8,
+     "last": {
+      "turn": {
+       "pct": -1.6,
+       "px": 110.4
+      }
+     }
+    }
+   ],
+   "prices": {
+    "HKEX:700": 351.2,
+    "HKEX:9988": 85.2,
+    "HKEX:1810": 25.2,
+    "HKEX:981": 50.6,
+    "HKEX:992": 17.04,
+    "HKEX:3690": 71.7,
+    "HKEX:1347": 73.55,
+    "HKEX:1299": 70.95,
+    "HKEX:939": 9.68,
+    "HKEX:5": 123.2,
+    "HKEX:883": 21.18,
+    "HKEX:3750": 298.8,
+    "HKEX:2269": 44.9,
+    "HKEX:2318": 51.05,
+    "HKEX:1398": 7.49,
+    "HKEX:1211": 59.4,
+    "HKEX:2359": 184.9,
+    "HKEX:2628": 22.46,
+    "HKEX:2899": 25.06,
+    "HKEX:9999": 173.8,
+    "HKEX:388": 356.8,
+    "HKEX:9992": 138.2,
+    "HKEX:941": 77.8,
+    "HKEX:3988": 5.66,
+    "HKEX:1024": 21.64,
+    "HKEX:857": 9.02,
+    "HKEX:1801": 91.9,
+    "HKEX:9888": 64.45,
+    "HKEX:9618": 107.5,
+    "HKEX:6160": 267.4,
+    "HKEX:9961": 350.0,
+    "HKEX:669": 134.9,
+    "HKEX:2020": 82.8,
+    "HKEX:1378": 16.87,
+    "HKEX:1093": 8.475,
+    "HKEX:3968": 51.45,
+    "HKEX:2388": 43.9,
+    "HKEX:175": 14.47,
+    "HKEX:1088": 39.6,
+    "HKEX:386": 4.375,
+    "HKEX:300": 102.8,
+    "HKEX:2338": 20.88,
+    "HKEX:1109": 27.66,
+    "HKEX:16": 106.3,
+    "HKEX:27": 32.56,
+    "HKEX:3993": 10.7,
+    "HKEX:2382": 64.15,
+    "HKEX:2319": 22.44,
+    "HKEX:1": 64.4,
+    "HKEX:1177": 6.06
+   },
+   "label": "Hang Seng Index constituents, top 50 by 30-day value traded",
+   "total": 50,
+   "ma_bull": 13,
+   "hma_up": 30,
+   "rows": [
+    {
+     "tv": "HKEX:1088",
+     "symbol": "1088",
+     "name": "China Shenhua",
+     "close": 39.6,
+     "since": {
+      "turn": {
+       "bars_ago": 0,
+       "px": 39.6,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-14"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -4.53,
+     "from_high": -20.2,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 0,
+       "px": 39.6,
+       "date": "2026-12-14"
+      }
+     ],
+     "best": 0,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:1211",
+     "symbol": "1211",
+     "name": "BYD",
+     "close": 59.4,
+     "since": {
+      "turn": {
+       "bars_ago": 0,
+       "px": 59.4,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-14"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -8.32,
+     "from_high": -47.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 0,
+       "px": 59.4,
+       "date": "2026-12-14"
+      }
+     ],
+     "best": 0,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:2020",
+     "symbol": "2020",
+     "name": "ANTA Sports",
+     "close": 82.8,
+     "since": {
+      "turn": {
+       "bars_ago": 0,
+       "px": 82.8,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-14"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": 0.27,
+     "from_high": -6.8,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 0,
+       "px": 82.8,
+       "date": "2026-12-14"
+      }
+     ],
+     "best": 0,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:941",
+     "symbol": "941",
+     "name": "China Mobile",
+     "close": 77.8,
+     "since": {
+      "turn": {
+       "bars_ago": 0,
+       "px": 77.8,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-14"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -1.82,
+     "from_high": -11.8,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 0,
+       "px": 77.8,
+       "date": "2026-12-14"
+      }
+     ],
+     "best": 0,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:9992",
+     "symbol": "9992",
+     "name": "Pop Mart",
+     "close": 138.2,
+     "since": {
+      "turn": {
+       "bars_ago": 0,
+       "px": 138.2,
+       "diff": 0.0,
+       "pct": 0.0,
+       "date": "2026-12-14"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -3.59,
+     "from_high": -49.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 0,
+       "px": 138.2,
+       "date": "2026-12-14"
+      }
+     ],
+     "best": 0,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:175",
+     "symbol": "175",
+     "name": "Geely Automobile",
+     "close": 14.47,
+     "since": {
+      "turn": {
+       "bars_ago": 1,
+       "px": 13.51,
+       "diff": 0.96,
+       "pct": 7.1,
+       "date": "2026-12-11"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -4.37,
+     "from_high": -43.5,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 1,
+       "px": 13.51,
+       "date": "2026-12-11"
+      }
+     ],
+     "best": 1,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:2269",
+     "symbol": "2269",
+     "name": "WuXi Biologics",
+     "close": 44.9,
+     "since": {
+      "cross": {
+       "bars_ago": 2,
+       "px": 45.72,
+       "diff": -0.82,
+       "pct": -1.8,
+       "date": "2026-12-10"
+      },
+      "turn": {
+       "bars_ago": 8,
+       "px": 46.3,
+       "diff": -1.4,
+       "pct": -3.0,
+       "date": "2026-12-02"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 1.01,
+     "from_high": -22.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 2,
+       "px": 45.72,
+       "date": "2026-12-10"
+      },
+      {
+       "type": "HMA turn",
+       "bars_ago": 8,
+       "px": 46.3,
+       "date": "2026-12-02"
+      }
+     ],
+     "best": 2,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:300",
+     "symbol": "300",
+     "name": "Midea Group",
+     "close": 102.8,
+     "since": {
+      "turn": {
+       "bars_ago": 2,
+       "px": 101.6,
+       "diff": 1.2,
+       "pct": 1.2,
+       "date": "2026-12-10"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -0.43,
+     "from_high": -1.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 2,
+       "px": 101.6,
+       "date": "2026-12-10"
+      }
+     ],
+     "best": 2,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:386",
+     "symbol": "386",
+     "name": "Sinopec",
+     "close": 4.375,
+     "since": {
+      "turn": {
+       "bars_ago": 3,
+       "px": 4.51,
+       "diff": -0.135,
+       "pct": -3.0,
+       "date": "2026-12-09"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": -2.7,
+     "from_high": -23.2,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 3,
+       "px": 4.51,
+       "date": "2026-12-09"
+      }
+     ],
+     "best": 3,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:27",
+     "symbol": "27",
+     "name": "Galaxy Entertainment",
+     "close": 32.56,
+     "since": {
+      "turn": {
+       "bars_ago": 4,
+       "px": 33.28,
+       "diff": -0.72,
+       "pct": -2.2,
+       "date": "2026-12-08"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": -1.35,
+     "from_high": -26.4,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 4,
+       "px": 33.28,
+       "date": "2026-12-08"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:700",
+     "symbol": "700",
+     "name": "Tencent",
+     "close": 351.2,
+     "since": {
+      "turn": {
+       "bars_ago": 4,
+       "px": 349.4,
+       "diff": 1.8,
+       "pct": 0.5,
+       "date": "2026-12-08"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -4.5,
+     "from_high": -45.0,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 4,
+       "px": 349.4,
+       "date": "2026-12-08"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:992",
+     "symbol": "992",
+     "name": "Lenovo",
+     "close": 17.04,
+     "since": {
+      "cross": {
+       "bars_ago": 4,
+       "px": 19.09,
+       "diff": -2.05,
+       "pct": -10.7,
+       "date": "2026-12-08"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 2.37,
+     "from_high": -55.0,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 4,
+       "px": 19.09,
+       "date": "2026-12-08"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:9961",
+     "symbol": "9961",
+     "name": "Trip.com",
+     "close": 350.0,
+     "since": {
+      "turn": {
+       "bars_ago": 4,
+       "px": 325.8,
+       "diff": 24.2,
+       "pct": 7.4,
+       "date": "2026-12-08"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -0.47,
+     "from_high": -42.9,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 4,
+       "px": 325.8,
+       "date": "2026-12-08"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:9999",
+     "symbol": "9999",
+     "name": "NetEase",
+     "close": 173.8,
+     "since": {
+      "turn": {
+       "bars_ago": 4,
+       "px": 165.5,
+       "diff": 8.3,
+       "pct": 5.0,
+       "date": "2026-12-08"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -4.68,
+     "from_high": -25.3,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 4,
+       "px": 165.5,
+       "date": "2026-12-08"
+      }
+     ],
+     "best": 4,
+     "fresh": true
+    },
+    {
+     "tv": "HKEX:1378",
+     "symbol": "1378",
+     "name": "China Hongqiao",
+     "close": 16.87,
+     "since": {
+      "turn": {
+       "bars_ago": 5,
+       "px": 17.12,
+       "diff": -0.25,
+       "pct": -1.5,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -4.27,
+     "from_high": -59.2,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 5,
+       "px": 17.12,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 5,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:2319",
+     "symbol": "2319",
+     "name": "Mengniu Dairy",
+     "close": 22.44,
+     "since": {
+      "turn": {
+       "bars_ago": 5,
+       "px": 23.18,
+       "diff": -0.74,
+       "pct": -3.2,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 1.45,
+     "from_high": -4.0,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 5,
+       "px": 23.18,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 5,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:3690",
+     "symbol": "3690",
+     "name": "Meituan",
+     "close": 71.7,
+     "since": {
+      "turn": {
+       "bars_ago": 5,
+       "px": 66.05,
+       "diff": 5.65,
+       "pct": 8.6,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -1.2,
+     "from_high": -33.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 5,
+       "px": 66.05,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 5,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:883",
+     "symbol": "883",
+     "name": "CNOOC",
+     "close": 21.18,
+     "since": {
+      "turn": {
+       "bars_ago": 5,
+       "px": 21.3,
+       "diff": -0.12,
+       "pct": -0.6,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -2.22,
+     "from_high": -31.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 5,
+       "px": 21.3,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 5,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:9618",
+     "symbol": "9618",
+     "name": "JD.com",
+     "close": 107.5,
+     "since": {
+      "turn": {
+       "bars_ago": 5,
+       "px": 101.8,
+       "diff": 5.7,
+       "pct": 5.6,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -0.72,
+     "from_high": -18.9,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 5,
+       "px": 101.8,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 5,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:9888",
+     "symbol": "9888",
+     "name": "Baidu",
+     "close": 64.45,
+     "since": {
+      "turn": {
+       "bars_ago": 5,
+       "px": 62.5,
+       "diff": 1.95,
+       "pct": 3.1,
+       "date": "2026-12-07"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -5.81,
+     "from_high": -60.0,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 5,
+       "px": 62.5,
+       "date": "2026-12-07"
+      }
+     ],
+     "best": 5,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:1093",
+     "symbol": "1093",
+     "name": "CSPC Pharmaceutical",
+     "close": 8.475,
+     "since": {
+      "cross": {
+       "bars_ago": 6,
+       "px": 8.485,
+       "diff": -0.01,
+       "pct": -0.1,
+       "date": "2026-12-04"
+      },
+      "turn": {
+       "bars_ago": 10,
+       "px": 8.54,
+       "diff": -0.065,
+       "pct": -0.8,
+       "date": "2026-11-30"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 3.15,
+     "from_high": -22.7,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 6,
+       "px": 8.485,
+       "date": "2026-12-04"
+      },
+      {
+       "type": "HMA turn",
+       "bars_ago": 10,
+       "px": 8.54,
+       "date": "2026-11-30"
+      }
+     ],
+     "best": 6,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:1024",
+     "symbol": "1024",
+     "name": "Kuaishou",
+     "close": 21.64,
+     "since": {
+      "turn": {
+       "bars_ago": 6,
+       "px": 20.82,
+       "diff": 0.82,
+       "pct": 3.9,
+       "date": "2026-12-04"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -7.09,
+     "from_high": -74.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 6,
+       "px": 20.82,
+       "date": "2026-12-04"
+      }
+     ],
+     "best": 6,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:1",
+     "symbol": "1",
+     "name": "CK Hutchison",
+     "close": 64.4,
+     "since": {
+      "turn": {
+       "bars_ago": 7,
+       "px": 66.4,
+       "diff": -2.0,
+       "pct": -3.0,
+       "date": "2026-12-03"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": -1.2,
+     "from_high": -13.4,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 7,
+       "px": 66.4,
+       "date": "2026-12-03"
+      }
+     ],
+     "best": 7,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:2318",
+     "symbol": "2318",
+     "name": "Ping An",
+     "close": 51.05,
+     "since": {
+      "cross": {
+       "bars_ago": 7,
+       "px": 52.3,
+       "diff": -1.25,
+       "pct": -2.4,
+       "date": "2026-12-03"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 0.31,
+     "from_high": -31.7,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 7,
+       "px": 52.3,
+       "date": "2026-12-03"
+      }
+     ],
+     "best": 7,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:2382",
+     "symbol": "2382",
+     "name": "Sunny Optical",
+     "close": 64.15,
+     "since": {
+      "cross": {
+       "bars_ago": 7,
+       "px": 66.05,
+       "diff": -1.9,
+       "pct": -2.9,
+       "date": "2026-12-03"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 0.14,
+     "from_high": -26.8,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 7,
+       "px": 66.05,
+       "date": "2026-12-03"
+      }
+     ],
+     "best": 7,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:669",
+     "symbol": "669",
+     "name": "Techtronic",
+     "close": 134.9,
+     "since": {
+      "cross": {
+       "bars_ago": 7,
+       "px": 147.3,
+       "diff": -12.4,
+       "pct": -8.4,
+       "date": "2026-12-03"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 1.78,
+     "from_high": -12.9,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 7,
+       "px": 147.3,
+       "date": "2026-12-03"
+      }
+     ],
+     "best": 7,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:388",
+     "symbol": "388",
+     "name": "HKEX",
+     "close": 356.8,
+     "since": {
+      "turn": {
+       "bars_ago": 8,
+       "px": 369.2,
+       "diff": -12.4,
+       "pct": -3.4,
+       "date": "2026-12-02"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": -1.04,
+     "from_high": -19.8,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 8,
+       "px": 369.2,
+       "date": "2026-12-02"
+      }
+     ],
+     "best": 8,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:1801",
+     "symbol": "1801",
+     "name": "Innovent Biologics",
+     "close": 91.9,
+     "since": {
+      "cross": {
+       "bars_ago": 9,
+       "px": 89.05,
+       "diff": 2.85,
+       "pct": 3.2,
+       "date": "2026-12-01"
+      },
+      "turn": {
+       "bars_ago": 10,
+       "px": 90.05,
+       "diff": 1.85,
+       "pct": 2.1,
+       "date": "2026-11-30"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": 3.87,
+     "from_high": -18.5,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "MA cross",
+       "bars_ago": 9,
+       "px": 89.05,
+       "date": "2026-12-01"
+      },
+      {
+       "type": "HMA turn",
+       "bars_ago": 10,
+       "px": 90.05,
+       "date": "2026-11-30"
+      }
+     ],
+     "best": 9,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:2899",
+     "symbol": "2899",
+     "name": "Zijin Mining",
+     "close": 25.06,
+     "since": {
+      "turn": {
+       "bars_ago": 9,
+       "px": 25.54,
+       "diff": -0.48,
+       "pct": -1.9,
+       "date": "2026-12-01"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": -0.77,
+     "from_high": -46.7,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 9,
+       "px": 25.54,
+       "date": "2026-12-01"
+      }
+     ],
+     "best": 9,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:3993",
+     "symbol": "3993",
+     "name": "CMOC Group",
+     "close": 10.7,
+     "since": {
+      "turn": {
+       "bars_ago": 9,
+       "px": 11.27,
+       "diff": -0.57,
+       "pct": -5.1,
+       "date": "2026-12-01"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": -1.8,
+     "from_high": -57.6,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 9,
+       "px": 11.27,
+       "date": "2026-12-01"
+      }
+     ],
+     "best": 9,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:9988",
+     "symbol": "9988",
+     "name": "Alibaba",
+     "close": 85.2,
+     "since": {
+      "turn": {
+       "bars_ago": 9,
+       "px": 87.35,
+       "diff": -2.15,
+       "pct": -2.5,
+       "date": "2026-12-01"
+      }
+     },
+     "above_hma": true,
+     "gap_pct": -2.61,
+     "from_high": -51.1,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 9,
+       "px": 87.35,
+       "date": "2026-12-01"
+      }
+     ],
+     "best": 9,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:1177",
+     "symbol": "1177",
+     "name": "Sino Biopharmaceutical",
+     "close": 6.06,
+     "since": {
+      "turn": {
+       "bars_ago": 10,
+       "px": 5.875,
+       "diff": 0.185,
+       "pct": 3.1,
+       "date": "2026-11-30"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 7.06,
+     "from_high": -17.0,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 10,
+       "px": 5.875,
+       "date": "2026-11-30"
+      }
+     ],
+     "best": 10,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:2628",
+     "symbol": "2628",
+     "name": "China Life",
+     "close": 22.46,
+     "since": {
+      "turn": {
+       "bars_ago": 10,
+       "px": 24.5,
+       "diff": -2.04,
+       "pct": -8.3,
+       "date": "2026-11-30"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": -0.2,
+     "from_high": -37.9,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 10,
+       "px": 24.5,
+       "date": "2026-11-30"
+      }
+     ],
+     "best": 10,
+     "fresh": false
+    },
+    {
+     "tv": "HKEX:6160",
+     "symbol": "6160",
+     "name": "BeOne Medicines",
+     "close": 267.4,
+     "since": {
+      "turn": {
+       "bars_ago": 10,
+       "px": 261.6,
+       "diff": 5.8,
+       "pct": 2.2,
+       "date": "2026-11-30"
+      }
+     },
+     "above_hma": false,
+     "gap_pct": 4.4,
+     "from_high": -1.0,
+     "earnings": null,
+     "fund": null,
+     "signals": [
+      {
+       "type": "HMA turn",
+       "bars_ago": 10,
+       "px": 261.6,
+       "date": "2026-11-30"
+      }
+     ],
+     "best": 10,
+     "fresh": false
+    }
+   ]
+  }
+ }
+}
